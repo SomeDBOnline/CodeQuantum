@@ -1,0 +1,21 @@
+Name, Cuisine, AverageCost, Ingredients, Vegan, Vegetarian
+Grilled Cheese,1,Bread
+Grilled Cheese,2,Cheese
+Grilled Cheese,3,Butter
+Cereal,1,milk
+Cereal,2,cereal
+BLT,1,Bread
+BLT,2,Lettuce
+BLT,3,Tomato
+hdhdh,1,hyy
+jj,1,jj
+Deep Fried Oreo,American,10.0,1,Oreo,true,false
+Deep Fried Oreo,American,10.0,2,Oil,true,false
+BLT,American,12.0,1,Bread,false,true
+BLT,American,12.0,2,Lettuce,false,true
+BLT,American,12.0,3,Tomato,false,true
+Korean,korean,50.0,1,korean,false,true
+Tacos Asada,Mexican,15.0,1,Tortilla,false,false
+Tacos Asada,Mexican,15.0,2,Al Pastor Meat,false,false
+Tacos Asada,Mexican,15.0,3,Onions,false,false
+Tacos Asada,Mexican,15.0,4,Cilantro,false,false
