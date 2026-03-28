@@ -1,0 +1,13 @@
+Name, Cuisine, AverageCost, Ingredients, Vegan, Vegetarian
+Pancakes,American,5.5,1,Flour (steps here),false,true
+Pancakes,American,5.5,2,Eggs (steps here),false,true
+Pancakes,American,5.5,3,Milk (steps here),false,true
+Pancakes,American,5.5,4,Sugar (steps here),false,true
+Vegan Salad,Mediterranean,4.0,1,Lettuce,true,true
+Vegan Salad,Mediterranean,4.0,2,Tomato,true,true
+Vegan Salad,Mediterranean,4.0,3,Cucumber,true,true
+Vegan Salad,Mediterranean,4.0,4,Olive Oil,true,true
+Chicken Stir Fry,Asian,8.75,1,Chicken,false,false
+Chicken Stir Fry,Asian,8.75,2,Soy Sauce,false,false
+Chicken Stir Fry,Asian,8.75,3,Broccoli,false,false
+Chicken Stir Fry,Asian,8.75,4,Garlic,false,false
