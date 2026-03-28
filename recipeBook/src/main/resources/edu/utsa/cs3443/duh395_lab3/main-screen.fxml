@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<VBox alignment="CENTER" spacing="20.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="edu.utsa.cs3443.duh395_lab3.MainScreenController">
+    <padding>
+        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+    </padding>
+   <Label text="Recipe Book">
+      <font>
+         <Font size="51.0" />
+      </font>
+   </Label>
+   <HBox prefHeight="246.0" prefWidth="225.0">
+      <children>
+         <VBox prefHeight="246.0" prefWidth="197.0">
+            <children>
+               <Button fx:id="shopList" mnemonicParsing="false" onAction="#onHelloButtonClick" text="Show Recipes" />
+               <Button fx:id="shopList1" layoutX="10.0" layoutY="10.0" mnemonicParsing="false" onAction="#onHelloButtonClick" text="Add Recipe" />
+               <Label fx:id="myLabel" text="Look For:" />
+               <TextArea prefHeight="41.0" prefWidth="127.0" promptText="Enter Ingredient or Recipe Name" />
+               <Label fx:id="myLabel1" layoutX="10.0" layoutY="36.0" text="Avoid:" />
+               <TextArea layoutX="10.0" layoutY="53.0" prefHeight="41.0" prefWidth="127.0" promptText="Enter Ingredient or Recipe Name" />
+            </children>
+         </VBox>
+         <Label fx:id="output" />
+      </children>
+   </HBox>
+</VBox>

@@ -1,0 +1,7 @@
+name,cuisine,average cost,number of calories,x,x,aid capacity,has helipad
+Sushi,Japanese,16.0,400,x,x,78,true
+Pizza,American,69.0,1200,x,x,1000,true
+Spaghetti,Italian,69.0,1200,x,x,1000,true
+Pasta,Italian,37.0,40,x,x,700,true
+Burger,American,20.0,35,x,x,500,false
+Ramen,Japanese,20.0,22,x,x,300,false
